@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 236" width="410" height="236" role="img" aria-label="Radar de Sorteios: Monitora 10 rádios, detecta sorteios no áudio com o Gemini e avisa por push. Roda inteiro em serviços gratuitos de nuvem. React · Supabase · pg_cron · Gemini">
+<style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}.spin{animation:sp 4s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}.bl{animation:bl 4s ease-in-out infinite}@keyframes bl{50%{opacity:.2}}.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}.eye{transform-box:fill-box;transform-origin:center;animation:eye 4s infinite}@keyframes eye{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.move{display:none}}</style>
+<rect x="1" y="1" width="408" height="234" rx="14" fill="#101735" stroke="#263056" stroke-width="1.5"/>
+<g transform="translate(338 66)" fill="none" stroke="#5CD6FF"><circle r="46" stroke-opacity=".35"/><circle r="30" stroke-opacity=".5"/><circle r="14" stroke-opacity=".7"/><path d="M-46 0H46M0-46V46" stroke-opacity=".2"/>
+<g class="spin"><path d="M0 0L0-46A46 46 0 0 1 32.5-32.5Z" fill="#5CD6FF" fill-opacity=".35" stroke="none"/><path d="M0 0L32.5-32.5" stroke-width="2"/></g>
+<g stroke="none" fill="#FFB454"><circle class="bl" cx="18" cy="-22" r="3.6"/><circle class="bl" style="animation-delay:-1.3s" cx="-25" cy="10" r="3"/><circle class="bl" style="animation-delay:-2.6s" cx="10" cy="26" r="3"/></g></g>
+<text x="22" y="48" font-size="23" font-weight="700" fill="#EEF2FF">Radar de Sorteios</text>
+<text x="22" y="72" font-size="14" fill="#5CD6FF">IA que ouve rádio ao vivo</text>
+<text x="22" y="136" font-size="14.5" fill="#EEF2FF" fill-opacity=".9">Monitora 10 rádios, detecta sorteios no áudio</text><text x="22" y="157" font-size="14.5" fill="#EEF2FF" fill-opacity=".9">com o Gemini e avisa por push. Roda inteiro</text><text x="22" y="178" font-size="14.5" fill="#EEF2FF" fill-opacity=".9">em serviços gratuitos de nuvem.</text>
+<text class="m" x="22" y="214" font-size="12" fill="#A9B4D9">React · Supabase · pg_cron · Gemini</text>
+</svg>

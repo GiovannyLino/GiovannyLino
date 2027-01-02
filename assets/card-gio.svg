@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 236" width="410" height="236" role="img" aria-label="Gio.AI: Agente com tool calling que responde sobre mim, navega pela página e transmite a resposta em streaming. TypeScript · Node.js · Gemini · SSE">
+<style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}.spin{animation:sp 4s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}.bl{animation:bl 4s ease-in-out infinite}@keyframes bl{50%{opacity:.2}}.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}.eye{transform-box:fill-box;transform-origin:center;animation:eye 4s infinite}@keyframes eye{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.move{display:none}}</style>
+<rect x="1" y="1" width="408" height="234" rx="14" fill="#101735" stroke="#263056" stroke-width="1.5"/>
+<g transform="translate(338 66)"><path class="bob" d="M-32-32h64a13 13 0 0 1 13 13v32a13 13 0 0 1-13 13h-32l-17 15v-15h-15a13 13 0 0 1-13-13v-32a13 13 0 0 1 13-13z" fill="#1B2450" stroke="#C58CFF" stroke-width="2"/>
+<g class="bob" fill="#C58CFF"><rect class="eye" x="-20" y="-13" width="9" height="15" rx="4.5"/><rect class="eye" x="11" y="-13" width="9" height="15" rx="4.5"/><path d="M-9 11q9 7 18 0" fill="none" stroke="#C58CFF" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<text x="22" y="48" font-size="23" font-weight="700" fill="#EEF2FF">Gio.AI</text>
+<text x="22" y="72" font-size="14" fill="#C58CFF">Agente do meu portfólio</text>
+<text x="22" y="136" font-size="14.5" fill="#EEF2FF" fill-opacity=".9">Agente com tool calling que responde sobre</text><text x="22" y="157" font-size="14.5" fill="#EEF2FF" fill-opacity=".9">mim, navega pela página e transmite a</text><text x="22" y="178" font-size="14.5" fill="#EEF2FF" fill-opacity=".9">resposta em streaming.</text>
+<text class="m" x="22" y="214" font-size="12" fill="#A9B4D9">TypeScript · Node.js · Gemini · SSE</text>
+</svg>
